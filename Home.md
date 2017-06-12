@@ -11,11 +11,11 @@
 
 ### Member
 
-*  Park Jong Won - OUR CHIEFTAIN
+*  Park Jong Won - OUR CHIEFTAIN - jong1prk
 
-*  Seo Jeong Min - civilian A
+*  Seo Jeong Min - civilian A - sjmsjm1111
 
-*  Lee Sang Heon - civilian B
+*  Lee Sang Heon - civilian B - pod3275
 
 
 ### Links
