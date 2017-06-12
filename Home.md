@@ -3,7 +3,7 @@
 
 ### What is pandas
 
-pandas is data analyzer based on mathematical theory.
+*  pandas is data analyzer based on mathematical theory.
 
 ### Purpose of our team
 
@@ -17,9 +17,9 @@ Seo Jeong Min, Lee Sang Heon - two person
 
 
 ### Links
-[Team 084B static page](https://17-1-skku-oss.github.io/084B/)
+*  [Team 084B static page](https://17-1-skku-oss.github.io/084B/)
 
-[pandas project](http://pandas.pydata.org)
+*  [pandas project](http://pandas.pydata.org)
 
 ***
 
