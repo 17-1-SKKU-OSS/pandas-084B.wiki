@@ -36,5 +36,7 @@
 
 *  17-06-12 : README.rst 번역 및 수정 완료
 
+*  17-06-12 : Pandas 프로젝트에 Pull Request 완료
+
 
 ***
