@@ -3,13 +3,16 @@
 [Team 084B static page](https://17-1-skku-oss.github.io/084B/)
 
 [pandas project](http://pandas.pydata.org)
+
 ***
+
 ##Member
 
 Park Jong Won - our chieftain
 Seo Jeong Min, Lee Sang Heon - two person.
 
 ##Purpose of our team
+
 *  our destinations are pull-request something - python codes, modified or added DOC, anything else.
 
 ***
@@ -17,7 +20,9 @@ Seo Jeong Min, Lee Sang Heon - two person.
 ##What is pandas
 
 pandas is data analyzer based on mathmatical theory.
+
 ***
+
 ## What we've done
 
 
