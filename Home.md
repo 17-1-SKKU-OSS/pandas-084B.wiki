@@ -12,6 +12,7 @@ pandas is data analyzer based on mathematical theory.
 ### Member
 
 Park Jong Won - OUR CHIEFTAIN
+
 Seo Jeong Min, Lee Sang Heon - two person
 
 ### Purpose of our team
