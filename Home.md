@@ -11,9 +11,11 @@
 
 ### Member
 
-**  Park Jong Won - OUR CHIEFTAIN
+*  Park Jong Won - OUR CHIEFTAIN
 
-**  Seo Jeong Min, Lee Sang Heon - two person
+*  Seo Jeong Min - civilian A
+
+*  Lee Sang Heon - civilian B
 
 
 ### Links
