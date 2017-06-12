@@ -1,27 +1,22 @@
 # Welcome to the pandas-084B wiki!
 ***
+### Links
 [Team 084B static page](https://17-1-skku-oss.github.io/084B/)
 
 [pandas project](http://pandas.pydata.org)
 
-***
+### What is pandas
 
-## Member
+pandas is data analyzer based on mathematical theory.
 
-Park Jong Won - our chieftain
-Seo Jeong Min, Lee Sang Heon - two person.
+### Member
 
-***
+Park Jong Won - OUR CHIEFTAIN
+Seo Jeong Min, Lee Sang Heon - two person
 
-## Purpose of our team
+### Purpose of our team
 
 *  our destinations are pull-request something - python codes, modified or added DOC, anything else.
-
-***
-
-## What is pandas
-
-pandas is data analyzer based on mathmatical theory.
 
 ***
 
