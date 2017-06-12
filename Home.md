@@ -11,6 +11,8 @@
 Park Jong Won - our chieftain
 Seo Jeong Min, Lee Sang Heon - two person.
 
+***
+
 ## Purpose of our team
 
 *  our destinations are pull-request something - python codes, modified or added DOC, anything else.
@@ -32,4 +34,6 @@ pandas is data analyzer based on mathmatical theory.
 
 *  17-06-10 : README.rs 번역 완료
 
-*17-06-12 : README.rst 번역 완료
+*  17-06-12 : README.rst 번역 완료
+
+***
