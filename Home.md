@@ -1,12 +1,21 @@
 # Welcome to the pandas-084B wiki!
+***
+'[Team 084B static page](https://17-1-skku-oss.github.io/084B/)'
 
-## We choose pandas-data analyzer.
+'[pandas project](http://pandas.pydata.org)'
+***
+##Member
+Park Jong Won - our chieftain
+Seo Jeong Min, Lee Sang Heon - two person.
+##Purpose of our team
+*  our destinations are pull-request something - python codes, modified or added DOC, anything else.
+***
+##What is pandas
 
-our destinations are pull-request something - python codes, modified or added DOC, anything else.
+pandas is data analyzer based on mathmatical theory.
+***
+## What we've done
 
-팀 084B 정적페이지 : https://17-1-skku-oss.github.io/084B/
-
-pandas project : http://pandas.pydata.org
 
 17-06-05 : 판다스에 게시된 이슈 중 할만한거 찾아보기.
 
