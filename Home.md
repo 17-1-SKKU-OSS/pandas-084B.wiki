@@ -6,18 +6,18 @@
 
 ***
 
-##Member
+## Member
 
 Park Jong Won - our chieftain
 Seo Jeong Min, Lee Sang Heon - two person.
 
-##Purpose of our team
+## Purpose of our team
 
 *  our destinations are pull-request something - python codes, modified or added DOC, anything else.
 
 ***
 
-##What is pandas
+## What is pandas
 
 pandas is data analyzer based on mathmatical theory.
 
