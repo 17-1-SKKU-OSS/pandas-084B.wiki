@@ -38,5 +38,6 @@
 
 *  17-06-12 : Pandas 프로젝트에 Pull Request 완료.
 
+*  17-06-12 : 정적페이지 업데이트, 위키 업데이트, pandas 직접 pull-request 결과 accepted
 
 ***
